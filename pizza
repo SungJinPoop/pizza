@@ -1,0 +1,28 @@
+<DOCTYPE html>
+    <html>
+
+    <body>
+        <h1>
+            Pizza
+        </h1>
+        <h2>
+            What is a Pizza ?
+        </h2>
+        <p>A pizza is a Italian origin dish, consisting of a flat round base of dough baked with a topping of tomatoes
+            and cheese,typically with added meat, fish, or vegetables.
+        </p>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.OiSvlaFSlG1y0AD3Lb5uLgHaE8?pid=Api&P=0&h=180" alt="List of books"
+            width="300">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.5cX3llIK7g4zwZkZgaF1sgHaEx?pid=Api&P=0&h=180" alt="List of books"
+            width="300">
+        <h3>Here is a video on how to make a pizza at home</h3>
+        <iframe width="400" height="218" control autoplay>
+            <source
+                src="https://in.video.search.yahoo.com/video/play;_ylt=Awr1TpA3MOZoQi01JE_mHAx.;_ylu=c2VjA3NyBHNsawN2aWQEZ3BvcwMy?p=pizza&vid=b784ea95d5b61806673f660af9b12bff&turl=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOVP.205I6krjg12fxSZXcBYgVwHgFo%3Fpid%3DApi%26h%3D360%26w%3D480%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dsv3TXMSv6Lw&tit=The+Best+Homemade+Pizza+You%26%2339%3Bll+Ever+Eat+%7C+Tasty+101&c=1&sigr=qB0SvGPnYKZ7&sigt=bK_e5vwNlemR&sigi=5G0h4uacC7gY&fr2=p%3As%2Cv%3Av&h=360&w=480&l=579&age=1531666847&fr=mcafee&type=E211IN1357G0-E211IN1357G0&tt=b"
+                type="video/mp4">
+        </iframe>
+
+
+    </body>
+
+    </html>
